@@ -731,6 +731,9 @@ class FieldsViewController: UIViewController {
                 showErrorResponse(errorMessage: "Decoding error", errorDetails: ["description": message])
             case .threeDSError(let message):
                 showErrorResponse(errorMessage: "3DS error", errorDetails: ["description": message])
+            case .tokenizeInProgress:
+                // The first call is still running and returns its own result.
+                break
             case .uiContextError(let message):
                 showErrorResponse(errorMessage: "UI error", errorDetails: ["description": message])
             }
