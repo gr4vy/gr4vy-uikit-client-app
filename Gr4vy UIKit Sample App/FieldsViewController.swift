@@ -657,6 +657,7 @@ class FieldsViewController: UIViewController {
             preferredScheme: preferredScheme.isEmpty ? nil : preferredScheme
         ) { [weak self] result in
             DispatchQueue.main.async {
+                if case .failure(Gr4vyError.tokenizeInProgress) = result { return }
                 self?.finishLoading()
 
                 switch result {
