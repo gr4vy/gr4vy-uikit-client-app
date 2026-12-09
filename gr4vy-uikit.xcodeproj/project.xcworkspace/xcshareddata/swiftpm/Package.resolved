@@ -6,8 +6,8 @@
       "kind" : "remoteSourceControl",
       "location" : "https://github.com/gr4vy/gr4vy-swift",
       "state" : {
-        "branch" : "main",
-        "revision" : "e4ba16d918b0d17b1dcc88ff48128bb826124a37"
+        "revision" : "49a1d8639a6f940014d3cc4b46c0685e7e3fc026",
+        "version" : "2.0.0"
       }
     },
     {
