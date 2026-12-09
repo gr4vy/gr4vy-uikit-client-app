@@ -414,6 +414,8 @@ class PaymentOptionsViewController: UIViewController {
                 handleNetworkError(urlError, gr4vyID: gr4vyID)
             case .decodingError(let message):
                 showError("Decoding error: \(message)")
+            case .tokenizeInProgress:
+                showError("A 3DS tokenize is already running for this session")
             case .uiContextError(let message):
                 showError("UI error: \(message)")
             case .threeDSError(let message):
